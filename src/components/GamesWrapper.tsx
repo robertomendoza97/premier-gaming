@@ -14,11 +14,11 @@ const getGames = async () => {
   return json as Record<string, Games>;
 };
 
-const Grid = async () => {
+const GamesWrapper = async () => {
   const games = await getGames();
   const gamesArray = Object.values(games);
 
   return <AllGames gamesArray={gamesArray} />;
 };
 
-export default Grid;
+export default GamesWrapper;

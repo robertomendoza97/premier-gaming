@@ -46,7 +46,7 @@ export default async function GameDetailsPage({ params }: Props) {
 
   return (
     <div
-      className="w-full grow flex justify-center items-center"
+      className="w-full p-4 grow flex justify-center items-center"
       style={{
         backgroundImage: `url(${img})`,
         backgroundRepeat: "no-repeat",
@@ -54,11 +54,13 @@ export default async function GameDetailsPage({ params }: Props) {
         backgroundPosition: "center"
       }}
     >
-      <div className="w-1/2 backdrop-blur-3xl rounded-lg p-8 bg-amber-100/25 flex flex-col gap-8">
-        <h1 className="text-center text-4xl text-white">{title}</h1>
+      <div className="w-1/2 max-lg:gap-4 max-lg:p-4 max-lg:w-full backdrop-blur-3xl rounded-lg p-8 bg-amber-100/25 flex flex-col gap-8">
+        <h1 className="text-center text-4xl max-lg:text-xl text-white">
+          {title}
+        </h1>
         <hr className="border-white" />
         <div
-          className="text-white"
+          className="text-white max-lg:text-lg"
           dangerouslySetInnerHTML={{
             __html: !!content ? content : "No description available :("
           }}

@@ -1,11 +1,11 @@
-import Grid from "../components/Grid";
+import GamesWrapper from "../components/GamesWrapper";
 import Filter from "../components/Filter";
 
 export default function Home() {
   return (
     <main className="grow">
       <Filter />
-      <Grid />
+      <GamesWrapper />
     </main>
   );
 }

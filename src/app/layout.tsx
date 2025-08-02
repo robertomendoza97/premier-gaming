@@ -45,7 +45,13 @@ export default function RootLayout({
             <hr className="grow border-white" />
           </header>
           {children}
-          <footer className="w-full p-4 text-white">All rigths reserved</footer>
+          <footer className="w-full p-4 text-white">
+            <ul className="flex justify-center gap-4">
+              <li>About us</li>
+              <li>Contact</li>
+              <li>FAQ</li>
+            </ul>
+          </footer>
         </body>
       </AppProvider>
     </html>
