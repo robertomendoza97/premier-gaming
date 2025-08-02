@@ -1,7 +1,7 @@
 import { Games } from "@/types/games.type";
 import Game from "./Game";
 
-const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "http://localhost:3000";
+const baseUrl = "http://localhost:3000"; //if this were for a real deployment we have to use process.env.NEXT_PUBLIC_BASE_URL
 
 const getGames = async () => {
   const data = await fetch(`${baseUrl}/api/games`);
@@ -19,11 +19,11 @@ const Grid = async () => {
   const gamesArray = Object.values(games);
 
   return (
-    <>
+    <div className="grid grid-cols-4 gap-8 h-full p-4 w-fit mx-auto">
       {gamesArray.map(game => (
-        <Game key={game.slug} game={game} />
+        <Game key={game.id} game={game} />
       ))}
-    </>
+    </div>
   );
 };
 

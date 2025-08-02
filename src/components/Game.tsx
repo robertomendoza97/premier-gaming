@@ -1,0 +1,33 @@
+import { Games } from "@/types/games.type";
+import { cleanThumbnail } from "@/utils/cleanThumbnail";
+import Image from "next/image";
+import Link from "next/link";
+
+interface Props {
+  game: Games;
+}
+
+const Game = ({ game: { game_thumbnail, slug } }: Props) => {
+  const thumbnailUrl = cleanThumbnail(game_thumbnail);
+
+  return (
+    <div className="group rounded border overflow-hidden relative h-[300px] aspect-square cursor-pointer ">
+      <div className="absolute inset-0 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 ease-in-out bg-black/50 pointer-events-none" />
+      <Image
+        src={thumbnailUrl}
+        fill
+        alt="thumbnail"
+        unoptimized
+        className="object-cover group-hover:scale-105 transition-transform duration-300 ease-in-out z-0 "
+      />
+      <Link
+        href={`game/${slug}`}
+        className="absolute m-auto inset-0 opacity-0 group-hover:opacity-100 duration-300 ease-in-out z-20 w-fit h-fit cursor-pointer bg-cyan-200 px-4 py-2 rounded text-black"
+      >
+        GO
+      </Link>
+    </div>
+  );
+};
+
+export default Game;
