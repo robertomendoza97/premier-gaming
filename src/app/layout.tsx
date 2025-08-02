@@ -31,7 +31,7 @@ export default function RootLayout({
           className={`${geistSans.variable} ${geistMono.variable} antialiased flex flex-col justify-between min-h-screen `}
         >
           <header className="w-full flex justify-center items-center p-4">
-            <hr className="grow" />
+            <hr className="grow border-white" />
             <div className="relative w-[150px] h-[50px]">
               <Image
                 priority
@@ -42,12 +42,10 @@ export default function RootLayout({
                 sizes="150x50"
               />
             </div>
-            <hr className="grow" />
+            <hr className="grow border-white" />
           </header>
           {children}
-          <footer className="w-full p-4 bg-black text-white">
-            All rigths reserved
-          </footer>
+          <footer className="w-full p-4 text-white">All rigths reserved</footer>
         </body>
       </AppProvider>
     </html>

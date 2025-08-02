@@ -1,8 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #eaf2f8;
+  --foreground: #1a5276;
+  --headerBackground: #154360;
 }
 
 @theme inline {
@@ -12,11 +13,13 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+header,
+footer {
+  background-color: var(--headerBackground);
+}
+
+html {
+  background: var(--headerBackground);
 }
 
 body {

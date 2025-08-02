@@ -11,7 +11,7 @@ const Filter = () => {
         type="text"
         value={termToSearch}
         onChange={e => setTermToSearch(e.target.value)}
-        className="border rounded w-1/3 p-2"
+        className="border rounded w-1/3 p-2 bg-white"
         placeholder="Search for games..."
       />
     </div>
