@@ -26,12 +26,26 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased flex flex-col justify-between min-h-screen `}
       >
         <header className="w-full flex justify-center items-center p-4">
-          <Image src="/logo.png" alt="logo" width={100} height={150} />
+          <hr className="grow" />
+          <div className="relative w-[150px] h-[50px]">
+            <Image
+              priority
+              src="/logo.png"
+              alt="logo"
+              fill
+              className="object-contain"
+              sizes="150x50"
+            />
+          </div>
+          <hr className="grow" />
         </header>
         {children}
+        <footer className="w-full p-4 bg-black text-white">
+          All rigths reserved
+        </footer>
       </body>
     </html>
   );

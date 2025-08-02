@@ -1,4 +1,4 @@
-export const cleanThumbnail = (thumbnail: string): string => {
+export const setImagePrefix = (thumbnail: string): string => {
   const thumbnailUrl = `https:${thumbnail}`;
   return thumbnailUrl;
 };
